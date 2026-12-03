@@ -8,12 +8,22 @@ The robot executes a predefined pick-and-place sequence using its standard Lite 
 
 This is a **fixed-sequence execution recorder**, not a human decision-policy collector, collision planner, or LTLf learning implementation. Command completion does not establish successful physical grasp or placement.
 
+## Experimental setup
+
+<p align="center">
+  <img src="robot-trajectory.svg" width="700" alt="Conceptual Lite 6 duck pick-and-place trajectory showing pickup, lift, transfer, placement, and retraction">
+</p>
+<p align="center">
+  <em>Figure 1. Conceptual representation of the programmed pick-and-place trajectory. The diagram is not a validated workspace model.</em>
+</p>
+
 ## Repository structure
 
 ```text
 lite6-trajectory-collector/
 ├── README.md
 ├── lite6_trajectory.py
+├── robot-trajectory.svg
 ├── requirements.txt
 ├── .gitignore
 └── demonstrations/       # Generated at runtime
